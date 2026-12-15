@@ -1,6 +1,6 @@
 cask "island" do
-  version "0.4.0"
-  sha256 "535c33774996600a93cb13b9762e93fd062eae7f6a0cd19237887a2903ffd9b7"
+  version "0.4.1"
+  sha256 "003d6bd27ccbfe48720e25f84c813a99026fe807c104395676aae19c8cd54272"
 
   url "https://github.com/hmbakhsh/island/releases/download/v#{version}/Island.zip"
   name "Island"
