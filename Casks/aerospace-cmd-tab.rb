@@ -1,6 +1,6 @@
 cask "aerospace-cmd-tab" do
-  version "1.0"
-  sha256 "de5aad7664c1b54ed76d6f50fcb660a05b49e43311d4f9db6b0816537c891bca"
+  version "1.1"
+  sha256 "1e6ba2512d80d16c9075cd3002d8976483d5b6680bbfece6644a1b53d4a31b57"
 
   url "https://github.com/hmbakhsh/aerospace-cmd-tab/releases/download/v#{version}/AeroSpace-Cmd-Tab.zip"
   name "AeroSpace Cmd-Tab"
@@ -14,8 +14,6 @@ cask "aerospace-cmd-tab" do
   postflight_steps do
     run "/usr/bin/xattr",
         args: ["-dr", "com.apple.quarantine", "{{appdir}}/AeroSpace Cmd-Tab.app"]
-    run "/usr/bin/open",
-        args: ["{{appdir}}/AeroSpace Cmd-Tab.app"]
   end
 
   uninstall quit: "com.hbak.aerospace-cmd-tab"
@@ -31,6 +29,10 @@ cask "aerospace-cmd-tab" do
     AeroSpace Cmd-Tab is self-signed, not notarized. This cask removes its
     quarantine attribute during installation.
 
-    Allow it under System Settings > Privacy & Security when macOS asks.
+    Start it once with:
+
+      open -a "AeroSpace Cmd-Tab"
+
+    Then allow it under System Settings > Privacy & Security.
   EOS
 end
