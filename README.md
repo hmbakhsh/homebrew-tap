@@ -45,3 +45,15 @@ open -a Island
 ```
 
 See the [source repository](https://github.com/hmbakhsh/island).
+
+## AeroSpace Cmd-Tab
+
+⌘Tab window switcher for the AeroSpace tiling window manager:
+
+```sh
+brew trust --cask hmbakhsh/tap/aerospace-cmd-tab
+brew install --cask hmbakhsh/tap/aerospace-cmd-tab
+open -a "AeroSpace Cmd-Tab"
+```
+
+See the [source repository](https://github.com/hmbakhsh/aerospace-cmd-tab).
