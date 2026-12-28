@@ -1,6 +1,6 @@
 cask "aerospace-cmd-tab" do
-  version "1.3"
-  sha256 "67e8b79a5d106c13dd0597de9146a00f32fe2a22c2cc0b7425676aedf84f2708"
+  version "1.4"
+  sha256 "7e062312f38fbd93de70c9613160c16b3fdcbc61608e74ddf500831a951541dc"
 
   url "https://github.com/hmbakhsh/aerospace-cmd-tab/releases/download/v#{version}/AeroSpace-Cmd-Tab.zip"
   name "AeroSpace Cmd-Tab"
